@@ -1,169 +1,7 @@
 {
-  "generated_at": "2026-12-21T15:01:27.921Z",
+  "generated_at": "2026-12-21T21:01:24.649Z",
   "report_date_eastern": "2026-12-21",
   "games": [
-    {
-      "matchup": {
-        "home": "Incarnate Word Cardinals",
-        "away": "New Orleans Privateers",
-        "commence_time": "2026-12-21T17:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -134,
-            "away": 112,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          },
-          "draftkings": {
-            "home": -141,
-            "away": 117,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -107,
-            "awaySpreadOdds": -113
-          },
-          "betmgm": {
-            "home": -140,
-            "away": 115,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Incarnate Word Cardinals": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "New Orleans Privateers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Miami Hurricanes",
-        "away": "South Carolina Upstate Spartans",
-        "commence_time": "2026-12-21T18:00:00Z",
-        "odds": {
-          "fanduel": {
-            "homeSpread": -41.5,
-            "awaySpread": 41.5,
-            "homeSpreadOdds": -104,
-            "awaySpreadOdds": -118
-          },
-          "draftkings": {
-            "homeSpread": -40.5,
-            "awaySpread": 40.5,
-            "homeSpreadOdds": -114,
-            "awaySpreadOdds": -106
-          }
-        }
-      },
-      "teams": {
-        "Miami Hurricanes": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "South Carolina Upstate Spartans": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
     {
       "matchup": {
         "home": "Grambling St Tigers",
@@ -171,28 +9,18 @@
         "commence_time": "2026-12-21T19:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 142,
-            "away": -172,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": 151,
-            "away": -183,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -116,
-            "awaySpreadOdds": -104
+            "home": -7000,
+            "away": 1300,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -260,
+            "awaySpreadOdds": 188
           },
           "betmgm": {
-            "home": 150,
-            "away": -185,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "homeSpread": -5.5,
+            "awaySpread": 5.5,
+            "homeSpreadOdds": -102,
+            "awaySpreadOdds": -130
           }
         }
       },
@@ -258,26 +86,24 @@
         "commence_time": "2026-12-21T19:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -30000,
-            "away": 3500,
-            "homeSpread": -27.5,
-            "awaySpread": 27.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "homeSpread": -23.5,
+            "awaySpread": 23.5,
+            "homeSpreadOdds": -112,
+            "awaySpreadOdds": -118
           },
           "draftkings": {
-            "home": -10000,
-            "away": 3200,
-            "homeSpread": -27.5,
-            "awaySpread": 27.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
+            "homeSpread": -18.5,
+            "awaySpread": 18.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -125
           },
           "betmgm": {
-            "homeSpread": -27.5,
-            "awaySpread": 27.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "home": -10000,
+            "away": 3300,
+            "homeSpread": -17.5,
+            "awaySpread": 17.5,
+            "homeSpreadOdds": -130,
+            "awaySpreadOdds": -102
           }
         }
       },
@@ -338,116 +164,29 @@
     },
     {
       "matchup": {
-        "home": "Maine Black Bears",
-        "away": "Merrimack Warriors",
-        "commence_time": "2026-12-21T19:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 220,
-            "away": -275,
-            "homeSpread": 6.5,
-            "awaySpread": -6.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          },
-          "draftkings": {
-            "home": 232,
-            "away": -287,
-            "homeSpread": 6.5,
-            "awaySpread": -6.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          },
-          "betmgm": {
-            "home": 225,
-            "away": -275,
-            "homeSpread": 6.5,
-            "awaySpread": -6.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Maine Black Bears": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Merrimack Warriors": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
         "home": "Texas A&M Aggies",
         "away": "North Florida Ospreys",
         "commence_time": "2026-12-21T19:00:00Z",
         "odds": {
           "fanduel": {
-            "homeSpread": -33.5,
-            "awaySpread": 33.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
+            "homeSpread": -19.5,
+            "awaySpread": 19.5,
+            "homeSpreadOdds": -136,
+            "awaySpreadOdds": 102
           },
           "draftkings": {
-            "home": -9900,
-            "away": 3000,
-            "homeSpread": -32.5,
-            "awaySpread": 32.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpread": -20.5,
+            "awaySpread": 20.5,
+            "homeSpreadOdds": -145,
+            "awaySpreadOdds": 114
           },
           "betmgm": {
-            "homeSpread": -32.5,
-            "awaySpread": 32.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "home": -10000,
+            "away": 3300,
+            "homeSpread": -20.5,
+            "awaySpread": 20.5,
+            "homeSpreadOdds": -140,
+            "awaySpreadOdds": 105
           }
         }
       },
@@ -513,28 +252,28 @@
         "commence_time": "2026-12-21T20:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -245,
-            "away": 202,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
+            "home": -4000,
+            "away": 1200,
+            "homeSpread": -15.5,
+            "awaySpread": 15.5,
+            "homeSpreadOdds": -112,
+            "awaySpreadOdds": -118
           },
           "draftkings": {
-            "home": -267,
-            "away": 216,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -107,
-            "awaySpreadOdds": -113
+            "home": -4800,
+            "away": 1600,
+            "homeSpread": -17.5,
+            "awaySpread": 17.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -120
           },
           "betmgm": {
-            "home": -275,
-            "away": 220,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "home": -10000,
+            "away": 1450,
+            "homeSpread": -17.5,
+            "awaySpread": 17.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -118
           }
         }
       },
@@ -600,27 +339,27 @@
         "commence_time": "2026-12-21T20:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 330,
-            "away": -430,
-            "homeSpread": 9.5,
-            "awaySpread": -9.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
+            "home": 2500,
+            "away": -20000,
+            "homeSpread": 19.5,
+            "awaySpread": -19.5,
+            "homeSpreadOdds": -112,
+            "awaySpreadOdds": -118
           },
           "draftkings": {
-            "home": 327,
-            "away": -416,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -104,
-            "awaySpreadOdds": -116
+            "home": 3500,
+            "away": -50000,
+            "homeSpread": 19.5,
+            "awaySpread": -19.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -115
           },
           "betmgm": {
-            "home": 320,
-            "away": -425,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -105,
+            "home": 3300,
+            "away": -10000,
+            "homeSpread": 20.5,
+            "awaySpread": -20.5,
+            "homeSpreadOdds": -115,
             "awaySpreadOdds": -115
           }
         }
@@ -682,120 +421,33 @@
     },
     {
       "matchup": {
-        "home": "UMKC Kangaroos",
-        "away": "SIU-Edwardsville Cougars",
-        "commence_time": "2026-12-21T20:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -160,
-            "away": 132,
-            "homeSpread": -3.5,
-            "awaySpread": 3.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          },
-          "draftkings": {
-            "home": -172,
-            "away": 142,
-            "homeSpread": -3.5,
-            "awaySpread": 3.5,
-            "homeSpreadOdds": -113,
-            "awaySpreadOdds": -107
-          },
-          "betmgm": {
-            "home": -170,
-            "away": 140,
-            "homeSpread": -3.5,
-            "awaySpread": 3.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "UMKC Kangaroos": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "SIU-Edwardsville Cougars": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
         "home": "UAB Blazers",
         "away": "UNC Asheville Bulldogs",
-        "commence_time": "2026-12-21T20:00:00Z",
+        "commence_time": "2026-12-21T20:02:01Z",
         "odds": {
           "fanduel": {
-            "home": -950,
-            "away": 640,
-            "homeSpread": -12.5,
-            "awaySpread": 12.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "home": -2000,
+            "away": 830,
+            "homeSpread": -11.5,
+            "awaySpread": 11.5,
+            "homeSpreadOdds": -122,
+            "awaySpreadOdds": -108
           },
           "draftkings": {
-            "home": -810,
-            "away": 590,
-            "homeSpread": -12.5,
-            "awaySpread": 12.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
+            "home": -950,
+            "away": 575,
+            "homeSpread": -10.5,
+            "awaySpread": 10.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -120
           },
           "betmgm": {
-            "home": -900,
-            "away": 575,
-            "homeSpread": -12.5,
-            "awaySpread": 12.5,
+            "home": -1100,
+            "away": 600,
+            "homeSpread": -10.5,
+            "awaySpread": 10.5,
             "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "awaySpreadOdds": -118
           }
         }
       },
@@ -856,25 +508,104 @@
     },
     {
       "matchup": {
+        "home": "UMKC Kangaroos",
+        "away": "SIU-Edwardsville Cougars",
+        "commence_time": "2026-12-21T20:09:58Z",
+        "odds": {
+          "draftkings": {
+            "home": 195,
+            "away": -260,
+            "homeSpread": 5.5,
+            "awaySpread": -5.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -115
+          },
+          "betmgm": {
+            "home": 225,
+            "away": -300,
+            "homeSpread": 6.5,
+            "awaySpread": -6.5,
+            "homeSpreadOdds": -125,
+            "awaySpreadOdds": -105
+          }
+        }
+      },
+      "teams": {
+        "UMKC Kangaroos": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        },
+        "SIU-Edwardsville Cougars": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        }
+      }
+    },
+    {
+      "matchup": {
         "home": "Michigan Wolverines",
         "away": "Detroit Mercy Titans",
         "commence_time": "2026-12-21T21:00:00Z",
         "odds": {
           "fanduel": {
-            "homeSpread": -35.5,
-            "awaySpread": 35.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -104
+            "homeSpread": -34.5,
+            "awaySpread": 34.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           },
           "draftkings": {
-            "homeSpread": -35.5,
-            "awaySpread": 35.5,
-            "homeSpreadOdds": -114,
-            "awaySpreadOdds": -106
+            "homeSpread": -34.5,
+            "awaySpread": 34.5,
+            "homeSpreadOdds": -113,
+            "awaySpreadOdds": -107
           },
           "betmgm": {
-            "homeSpread": -35.5,
-            "awaySpread": 35.5,
+            "homeSpread": -34.5,
+            "awaySpread": 34.5,
             "homeSpreadOdds": -115,
             "awaySpreadOdds": -105
           }
@@ -942,28 +673,28 @@
         "commence_time": "2026-12-21T21:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 132,
-            "away": -160,
-            "homeSpread": 3.5,
-            "awaySpread": -3.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          },
-          "draftkings": {
-            "home": 140,
-            "away": -169,
-            "homeSpread": 3.5,
-            "awaySpread": -3.5,
-            "homeSpreadOdds": -111,
-            "awaySpreadOdds": -109
-          },
-          "betmgm": {
-            "home": 140,
+            "home": 142,
             "away": -170,
             "homeSpread": 3.5,
             "awaySpread": -3.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
+          },
+          "draftkings": {
+            "home": 146,
+            "away": -178,
+            "homeSpread": 3.5,
+            "awaySpread": -3.5,
+            "homeSpreadOdds": -106,
+            "awaySpreadOdds": -114
+          },
+          "betmgm": {
+            "home": 145,
+            "away": -175,
+            "homeSpread": 3.5,
+            "awaySpread": -3.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -1029,22 +760,22 @@
         "commence_time": "2026-12-21T22:00:00Z",
         "odds": {
           "fanduel": {
-            "homeSpread": -32.5,
-            "awaySpread": 32.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpread": -31.5,
+            "awaySpread": 31.5,
+            "homeSpreadOdds": -118,
+            "awaySpreadOdds": -104
           },
           "draftkings": {
-            "homeSpread": -32.5,
-            "awaySpread": 32.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -116
+            "homeSpread": -31.5,
+            "awaySpread": 31.5,
+            "homeSpreadOdds": -112,
+            "awaySpreadOdds": -108
           },
           "betmgm": {
             "homeSpread": -32.5,
             "awaySpread": 32.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "homeSpreadOdds": -102,
+            "awaySpreadOdds": -118
           }
         }
       },
@@ -1110,28 +841,28 @@
         "commence_time": "2026-12-21T22:30:00Z",
         "odds": {
           "fanduel": {
-            "home": -200,
-            "away": 164,
+            "home": -182,
+            "away": 152,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -114,
-            "awaySpreadOdds": -106
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           },
           "draftkings": {
-            "home": -205,
-            "away": 168,
-            "homeSpread": -4.5,
-            "awaySpread": 4.5,
-            "homeSpreadOdds": -112,
-            "awaySpreadOdds": -108
+            "home": -187,
+            "away": 154,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           },
           "betmgm": {
             "home": -190,
             "away": 155,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -1201,24 +932,24 @@
             "away": 2000,
             "homeSpread": -22.5,
             "awaySpread": 22.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "homeSpreadOdds": -120,
+            "awaySpreadOdds": -102
           },
           "draftkings": {
-            "home": -5800,
-            "away": 2300,
+            "home": -9000,
+            "away": 2700,
             "homeSpread": -22.5,
             "awaySpread": 22.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
+            "homeSpreadOdds": -117,
+            "awaySpreadOdds": -104
           },
           "betmgm": {
             "home": -10000,
-            "away": 2000,
-            "homeSpread": -22.5,
-            "awaySpread": 22.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "away": 2200,
+            "homeSpread": -23.5,
+            "awaySpread": 23.5,
+            "homeSpreadOdds": -102,
+            "awaySpreadOdds": -118
           }
         }
       },
@@ -1284,22 +1015,22 @@
         "commence_time": "2026-12-21T23:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -50000,
+            "home": -20000,
             "away": 3500,
-            "homeSpread": -28.5,
-            "awaySpread": 28.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -104
+            "homeSpread": -27.5,
+            "awaySpread": 27.5,
+            "homeSpreadOdds": -108,
+            "awaySpreadOdds": -112
           },
           "draftkings": {
-            "homeSpread": -28.5,
-            "awaySpread": 28.5,
-            "homeSpreadOdds": -107,
-            "awaySpreadOdds": -113
+            "homeSpread": -27.5,
+            "awaySpread": 27.5,
+            "homeSpreadOdds": -113,
+            "awaySpreadOdds": -107
           },
           "betmgm": {
-            "homeSpread": -28.5,
-            "awaySpread": 28.5,
+            "homeSpread": -27.5,
+            "awaySpread": 27.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
           }
@@ -1367,26 +1098,26 @@
         "commence_time": "2026-12-21T23:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -50000,
+            "home": -20000,
             "away": 3500,
-            "homeSpread": -28.5,
-            "awaySpread": 28.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpread": -26.5,
+            "awaySpread": 26.5,
+            "homeSpreadOdds": -120,
+            "awaySpreadOdds": -102
           },
           "draftkings": {
-            "home": -9600,
-            "away": 3000,
+            "home": -9100,
+            "away": 2900,
             "homeSpread": -27.5,
             "awaySpread": 27.5,
-            "homeSpreadOdds": -116,
-            "awaySpreadOdds": -104
+            "homeSpreadOdds": -106,
+            "awaySpreadOdds": -114
           },
           "betmgm": {
-            "homeSpread": -28.5,
-            "awaySpread": 28.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "homeSpread": -27.5,
+            "awaySpread": 27.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           }
         }
       },
@@ -1452,8 +1183,8 @@
         "commence_time": "2026-12-21T23:30:00Z",
         "odds": {
           "fanduel": {
-            "home": -400,
-            "away": 310,
+            "home": -410,
+            "away": 320,
             "homeSpread": -8.5,
             "awaySpread": 8.5,
             "homeSpreadOdds": -120,
@@ -1469,7 +1200,7 @@
           },
           "betmgm": {
             "home": -475,
-            "away": 360,
+            "away": 350,
             "homeSpread": -9.5,
             "awaySpread": 9.5,
             "homeSpreadOdds": -110,
@@ -1539,28 +1270,28 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -205,
-            "away": 168,
+            "home": -188,
+            "away": 158,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -104
+            "homeSpreadOdds": -108,
+            "awaySpreadOdds": -112
           },
           "draftkings": {
-            "home": -227,
-            "away": 186,
+            "home": -199,
+            "away": 164,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -112,
-            "awaySpreadOdds": -108
+            "homeSpreadOdds": -108,
+            "awaySpreadOdds": -112
           },
           "betmgm": {
-            "home": -210,
-            "away": 170,
+            "home": -190,
+            "away": 155,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -1626,8 +1357,8 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 104,
-            "away": -125,
+            "home": 102,
+            "away": -122,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
             "homeSpreadOdds": -110,
@@ -1638,8 +1369,8 @@
             "away": -134,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -118
+            "homeSpreadOdds": -104,
+            "awaySpreadOdds": -117
           },
           "betmgm": {
             "home": 110,
@@ -1713,28 +1444,28 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -182,
-            "away": 152,
+            "home": -188,
+            "away": 158,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "homeSpreadOdds": -108,
+            "awaySpreadOdds": -112
           },
           "draftkings": {
-            "home": -197,
-            "away": 162,
+            "home": -191,
+            "away": 157,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -116
+            "homeSpreadOdds": -107,
+            "awaySpreadOdds": -113
           },
           "betmgm": {
-            "home": -190,
-            "away": 154,
+            "home": -200,
+            "away": 165,
             "homeSpread": -4.5,
             "awaySpread": 4.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           }
         }
       },
@@ -1800,26 +1531,28 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -265,
-            "away": 215,
+            "home": -275,
+            "away": 220,
             "homeSpread": -6.5,
             "awaySpread": 6.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
           },
           "draftkings": {
-            "home": -273,
-            "away": 221,
+            "home": -284,
+            "away": 230,
             "homeSpread": -6.5,
             "awaySpread": 6.5,
-            "homeSpreadOdds": -111,
-            "awaySpreadOdds": -109
+            "homeSpreadOdds": -112,
+            "awaySpreadOdds": -108
           },
           "betmgm": {
+            "home": -295,
+            "away": 230,
             "homeSpread": -6.5,
             "awaySpread": 6.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           }
         }
       },
@@ -1893,8 +1626,8 @@
             "awaySpreadOdds": -110
           },
           "draftkings": {
-            "home": -10000,
-            "away": 3200,
+            "home": -7300,
+            "away": 2600,
             "homeSpread": -25.5,
             "awaySpread": 25.5,
             "homeSpreadOdds": -109,
@@ -1970,7 +1703,7 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -108,
+            "home": -106,
             "away": -113,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
@@ -1978,12 +1711,12 @@
             "awaySpreadOdds": -104
           },
           "draftkings": {
-            "home": -108,
-            "away": -111,
+            "home": -115,
+            "away": -105,
             "homeSpread": -1.5,
             "awaySpread": 1.5,
-            "homeSpreadOdds": 109,
-            "awaySpreadOdds": -132
+            "homeSpreadOdds": 101,
+            "awaySpreadOdds": -123
           },
           "betmgm": {
             "home": -115,
@@ -2057,12 +1790,12 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 142,
-            "away": -170,
+            "home": 146,
+            "away": -178,
             "homeSpread": 3.5,
             "awaySpread": -3.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           },
           "draftkings": {
             "home": 146,
@@ -2073,8 +1806,8 @@
             "awaySpreadOdds": -111
           },
           "betmgm": {
-            "home": 145,
-            "away": -175,
+            "home": 140,
+            "away": -170,
             "homeSpread": 3.5,
             "awaySpread": -3.5,
             "homeSpreadOdds": -110,
@@ -2144,16 +1877,16 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "homeSpread": -48.5,
-            "awaySpread": 48.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "homeSpread": -46.5,
+            "awaySpread": 46.5,
+            "homeSpreadOdds": -118,
+            "awaySpreadOdds": -104
           },
           "draftkings": {
-            "homeSpread": -48.5,
-            "awaySpread": 48.5,
-            "homeSpreadOdds": -111,
-            "awaySpreadOdds": -108
+            "homeSpread": -47.5,
+            "awaySpread": 47.5,
+            "homeSpreadOdds": -106,
+            "awaySpreadOdds": -114
           }
         }
       },
@@ -2227,14 +1960,14 @@
           "draftkings": {
             "homeSpread": -30.5,
             "awaySpread": 30.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "homeSpreadOdds": -111,
+            "awaySpreadOdds": -109
           },
           "betmgm": {
-            "homeSpread": -31.5,
-            "awaySpread": 31.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "homeSpread": -30.5,
+            "awaySpread": 30.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           }
         }
       },
@@ -2306,6 +2039,14 @@
             "awaySpread": 3.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
+          },
+          "betmgm": {
+            "home": -170,
+            "away": 140,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           }
         }
       },
@@ -2458,28 +2199,28 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -1200,
-            "away": 760,
+            "home": -1000,
+            "away": 660,
             "homeSpread": -13.5,
             "awaySpread": 13.5,
-            "homeSpreadOdds": -114,
-            "awaySpreadOdds": -106
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -114
           },
           "draftkings": {
             "home": -980,
             "away": 690,
             "homeSpread": -13.5,
             "awaySpread": 13.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
+            "homeSpreadOdds": -104,
+            "awaySpreadOdds": -117
           },
           "betmgm": {
             "home": -1100,
             "away": 675,
             "homeSpread": -13.5,
             "awaySpread": 13.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -2545,28 +2286,28 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -146,
-            "away": 122,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -114,
-            "awaySpreadOdds": -106
+            "home": -152,
+            "away": 128,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -104,
+            "awaySpreadOdds": -118
           },
           "draftkings": {
             "home": -159,
             "away": 132,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -102
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -104,
+            "awaySpreadOdds": -116
           },
           "betmgm": {
-            "home": -155,
-            "away": 125,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -102
+            "home": -160,
+            "away": 135,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -2633,19 +2374,19 @@
         "odds": {
           "fanduel": {
             "home": -1450,
-            "away": 890,
-            "homeSpread": -14.5,
-            "awaySpread": 14.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": -1320,
-            "away": 880,
+            "away": 860,
             "homeSpread": -14.5,
             "awaySpread": 14.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
+          },
+          "draftkings": {
+            "home": -1340,
+            "away": 890,
+            "homeSpread": -14.5,
+            "awaySpread": 14.5,
+            "homeSpreadOdds": -104,
+            "awaySpreadOdds": -116
           },
           "betmgm": {
             "home": -1400,
@@ -2719,28 +2460,28 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 195,
-            "away": -240,
-            "homeSpread": 5.5,
-            "awaySpread": -5.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
+            "home": 210,
+            "away": -255,
+            "homeSpread": 6.5,
+            "awaySpread": -6.5,
+            "homeSpreadOdds": -114,
+            "awaySpreadOdds": -106
           },
           "draftkings": {
             "home": 217,
             "away": -268,
             "homeSpread": 6.5,
             "awaySpread": -6.5,
-            "homeSpreadOdds": -117,
-            "awaySpreadOdds": -103
+            "homeSpreadOdds": -114,
+            "awaySpreadOdds": -107
           },
           "betmgm": {
-            "home": 200,
-            "away": -250,
-            "homeSpread": 5.5,
-            "awaySpread": -5.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "home": 220,
+            "away": -275,
+            "homeSpread": 6.5,
+            "awaySpread": -6.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           }
         }
       },
@@ -2808,20 +2549,20 @@
           "fanduel": {
             "homeSpread": -35.5,
             "awaySpread": 35.5,
-            "homeSpreadOdds": -114,
-            "awaySpreadOdds": -106
+            "homeSpreadOdds": -106,
+            "awaySpreadOdds": -114
           },
           "draftkings": {
-            "homeSpread": -36.5,
-            "awaySpread": 36.5,
-            "homeSpreadOdds": -111,
-            "awaySpreadOdds": -109
+            "homeSpread": -34.5,
+            "awaySpread": 34.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           },
           "betmgm": {
-            "homeSpread": -36.5,
-            "awaySpread": 36.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "homeSpread": -35.5,
+            "awaySpread": 35.5,
+            "homeSpreadOdds": -102,
+            "awaySpreadOdds": -118
           }
         }
       },
@@ -2887,28 +2628,28 @@
         "commence_time": "2026-12-22T00:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 100,
-            "away": -120,
+            "home": -108,
+            "away": -110,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
-            "homeSpreadOdds": -112,
-            "awaySpreadOdds": -108
+            "homeSpreadOdds": -122,
+            "awaySpreadOdds": 100
           },
           "draftkings": {
+            "home": -103,
+            "away": -117,
+            "homeSpread": 1.5,
+            "awaySpread": -1.5,
+            "homeSpreadOdds": -125,
+            "awaySpreadOdds": 103
+          },
+          "betmgm": {
             "home": -105,
             "away": -115,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
-            "homeSpreadOdds": -126,
-            "awaySpreadOdds": 105
-          },
-          "betmgm": {
-            "home": -102,
-            "away": -118,
-            "homeSpread": 1.5,
-            "awaySpread": -1.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -102
+            "homeSpreadOdds": -120,
+            "awaySpreadOdds": 100
           }
         }
       },
@@ -2982,20 +2723,20 @@
             "awaySpreadOdds": -108
           },
           "draftkings": {
-            "home": 440,
-            "away": -577,
+            "home": 421,
+            "away": -550,
             "homeSpread": 10.5,
             "awaySpread": -10.5,
-            "homeSpreadOdds": -107,
-            "awaySpreadOdds": -113
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           },
           "betmgm": {
             "home": 425,
             "away": -600,
             "homeSpread": 10.5,
             "awaySpread": -10.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           }
         }
       },
@@ -3069,20 +2810,20 @@
             "awaySpreadOdds": -118
           },
           "draftkings": {
-            "home": -145,
-            "away": 120,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -109,
-            "awaySpreadOdds": -111
+            "home": -133,
+            "away": 110,
+            "homeSpread": -1.5,
+            "awaySpread": 1.5,
+            "homeSpreadOdds": -113,
+            "awaySpreadOdds": -107
           },
           "betmgm": {
-            "home": -140,
-            "away": 115,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "home": -130,
+            "away": 105,
+            "homeSpread": -1.5,
+            "awaySpread": 1.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           }
         }
       },
@@ -3148,28 +2889,28 @@
         "commence_time": "2026-12-22T00:30:00Z",
         "odds": {
           "fanduel": {
-            "home": -150,
-            "away": 125,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "home": -156,
+            "away": 130,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -106,
+            "awaySpreadOdds": -114
           },
           "draftkings": {
             "home": -158,
             "away": 130,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -102
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -103,
+            "awaySpreadOdds": -117
           },
           "betmgm": {
-            "home": -155,
-            "away": 125,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -102
+            "home": -160,
+            "away": 135,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -3322,28 +3063,28 @@
         "commence_time": "2026-12-22T01:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -225,
-            "away": 188,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": -236,
-            "away": 192,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
-          },
-          "betmgm": {
-            "home": -235,
-            "away": 195,
+            "home": -210,
+            "away": 172,
             "homeSpread": -5.5,
             "awaySpread": 5.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
+          },
+          "draftkings": {
+            "home": -227,
+            "away": 185,
+            "homeSpread": -4.5,
+            "awaySpread": 4.5,
+            "homeSpreadOdds": -118,
+            "awaySpreadOdds": -102
+          },
+          "betmgm": {
+            "home": -220,
+            "away": 180,
+            "homeSpread": -5.5,
+            "awaySpread": 5.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -3496,28 +3237,28 @@
         "commence_time": "2026-12-22T01:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -102,
-            "away": -118,
+            "home": 100,
+            "away": -120,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "homeSpreadOdds": -112,
+            "awaySpreadOdds": -108
           },
           "draftkings": {
             "home": 105,
             "away": -127,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
-            "homeSpreadOdds": -112,
-            "awaySpreadOdds": -108
+            "homeSpreadOdds": -108,
+            "awaySpreadOdds": -112
           },
           "betmgm": {
-            "home": 100,
-            "away": -120,
+            "home": 105,
+            "away": -130,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
           }
         }
       },
@@ -3591,14 +3332,16 @@
             "awaySpreadOdds": -110
           },
           "draftkings": {
-            "home": -9500,
-            "away": 3000,
+            "home": -6800,
+            "away": 2500,
             "homeSpread": -26.5,
             "awaySpread": 26.5,
             "homeSpreadOdds": -112,
             "awaySpreadOdds": -108
           },
           "betmgm": {
+            "home": -10000,
+            "away": 3000,
             "homeSpread": -26.5,
             "awaySpread": 26.5,
             "homeSpreadOdds": -115,
@@ -3676,8 +3419,8 @@
           "draftkings": {
             "homeSpread": -38.5,
             "awaySpread": 38.5,
-            "homeSpreadOdds": -112,
-            "awaySpreadOdds": -107
+            "homeSpreadOdds": -107,
+            "awaySpreadOdds": -113
           }
         }
       },
@@ -3750,21 +3493,9 @@
             "homeSpreadOdds": -118,
             "awaySpreadOdds": -104
           },
-          "draftkings": {
-            "home": -103,
-            "away": -117,
-            "homeSpread": 1.5,
-            "awaySpread": -1.5,
-            "homeSpreadOdds": -116,
-            "awaySpreadOdds": -104
-          },
           "betmgm": {
-            "home": -105,
-            "away": -115,
-            "homeSpread": 1.5,
-            "awaySpread": -1.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -102
+            "home": -110,
+            "away": -110
           }
         }
       },
@@ -3831,19 +3562,19 @@
         "odds": {
           "fanduel": {
             "home": -20000,
-            "away": 2500,
-            "homeSpread": -26.5,
-            "awaySpread": 26.5,
+            "away": 2400,
+            "homeSpread": -25.5,
+            "awaySpread": 25.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
           },
           "draftkings": {
-            "home": -9200,
-            "away": 2900,
-            "homeSpread": -26.5,
-            "awaySpread": 26.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -109
+            "home": -7300,
+            "away": 2600,
+            "homeSpread": -25.5,
+            "awaySpread": 25.5,
+            "homeSpreadOdds": -109,
+            "awaySpreadOdds": -111
           }
         }
       },
@@ -3917,20 +3648,20 @@
             "awaySpreadOdds": -102
           },
           "draftkings": {
-            "home": -341,
-            "away": 273,
+            "home": -352,
+            "away": 281,
+            "homeSpread": -7.5,
+            "awaySpread": 7.5,
+            "homeSpreadOdds": -109,
+            "awaySpreadOdds": -110
+          },
+          "betmgm": {
+            "home": -350,
+            "away": 280,
             "homeSpread": -7.5,
             "awaySpread": 7.5,
             "homeSpreadOdds": -115,
             "awaySpreadOdds": -105
-          },
-          "betmgm": {
-            "home": -350,
-            "away": 275,
-            "homeSpread": -8.5,
-            "awaySpread": 8.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -118
           }
         }
       },
@@ -4002,6 +3733,14 @@
             "awaySpread": 3.5,
             "homeSpreadOdds": -112,
             "awaySpreadOdds": -108
+          },
+          "betmgm": {
+            "home": -165,
+            "away": 135,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           }
         }
       },
