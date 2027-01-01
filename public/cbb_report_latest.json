@@ -1,1223 +1,41 @@
 {
-  "generated_at": "2026-12-31T21:01:22.587Z",
-  "report_date_eastern": "2026-12-31",
+  "generated_at": "2027-01-01T06:02:55.250Z",
+  "report_date_eastern": "2027-01-01",
   "games": [
     {
       "matchup": {
-        "home": "James Madison Dukes",
-        "away": "Arkansas St Red Wolves",
-        "commence_time": "2026-12-31T19:00:00Z",
+        "home": "Marist Red Foxes",
+        "away": "Canisius Golden Griffins",
+        "commence_time": "2027-01-01T19:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -265,
-            "away": 210,
-            "homeSpread": -3.5,
-            "awaySpread": 3.5,
-            "homeSpreadOdds": 104,
-            "awaySpreadOdds": -138
-          },
-          "draftkings": {
-            "home": -238,
-            "away": 180,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -110
-          },
-          "betmgm": {
-            "home": -175,
-            "away": 135,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -125,
-            "awaySpreadOdds": -105
-          }
-        }
-      },
-      "teams": {
-        "James Madison Dukes": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Arkansas St Red Wolves": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Bellarmine Knights",
-        "away": "North Alabama Lions",
-        "commence_time": "2026-12-31T19:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 3500,
-            "away": -50000,
-            "homeSpread": 7.5,
-            "awaySpread": -7.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -130
-          },
-          "draftkings": {
-            "homeSpread": 7.5,
-            "awaySpread": -7.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -125
-          },
-          "betmgm": {
-            "homeSpread": 7.5,
-            "awaySpread": -7.5,
-            "homeSpreadOdds": -125,
-            "awaySpreadOdds": -105
-          }
-        }
-      },
-      "teams": {
-        "Bellarmine Knights": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "North Alabama Lions": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "UNC Wilmington Seahawks",
-        "away": "Campbell Fighting Camels",
-        "commence_time": "2026-12-31T19:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -7000,
-            "away": 1300,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -128,
-            "awaySpreadOdds": -104
-          },
-          "draftkings": {
-            "home": -6500,
-            "away": 1800,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -115
-          },
-          "betmgm": {
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -130
-          }
-        }
-      },
-      "teams": {
-        "UNC Wilmington Seahawks": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Campbell Fighting Camels": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "William & Mary Tribe",
-        "away": "Drexel Dragons",
-        "commence_time": "2026-12-31T19:00:00Z",
-        "odds": {
-          "fanduel": {
-            "homeSpread": -16.5,
-            "awaySpread": 16.5,
-            "homeSpreadOdds": 100,
-            "awaySpreadOdds": -132
-          },
-          "draftkings": {
-            "homeSpread": -16.5,
-            "awaySpread": 16.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -125
-          },
-          "betmgm": {
-            "home": -10000,
-            "away": 3300,
-            "homeSpread": -16.5,
-            "awaySpread": 16.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "William & Mary Tribe": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Drexel Dragons": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Elon Phoenix",
-        "away": "North Carolina A&T Aggies",
-        "commence_time": "2026-12-31T19:00:00Z",
-        "odds": {
-          "fanduel": {
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -122
-          },
-          "draftkings": {
-            "home": 3500,
-            "away": -50000
-          },
-          "betmgm": {
-            "homeSpread": 9.5,
-            "awaySpread": -9.5,
-            "homeSpreadOdds": 125,
-            "awaySpreadOdds": -165
-          }
-        }
-      },
-      "teams": {
-        "Elon Phoenix": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "North Carolina A&T Aggies": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Old Dominion Monarchs",
-        "away": "UL Monroe Warhawks",
-        "commence_time": "2026-12-31T19:00:00Z",
-        "odds": {
-          "fanduel": {
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": 142,
-            "awaySpreadOdds": -192
-          },
-          "draftkings": {
-            "home": -6500,
-            "away": 1800,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -135,
-            "awaySpreadOdds": 105
-          },
-          "betmgm": {
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": 118,
-            "awaySpreadOdds": -155
-          }
-        }
-      },
-      "teams": {
-        "Old Dominion Monarchs": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "UL Monroe Warhawks": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Central Arkansas Bears",
-        "away": "Florida Gulf Coast Eagles",
-        "commence_time": "2026-12-31T19:04:06Z",
-        "odds": {
-          "draftkings": {
-            "home": 600,
-            "away": -1050
-          },
-          "betmgm": {
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -145,
-            "awaySpreadOdds": 110
-          }
-        }
-      },
-      "teams": {
-        "Central Arkansas Bears": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Florida Gulf Coast Eagles": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Coastal Carolina Chanticleers",
-        "away": "Louisiana Tech Bulldogs",
-        "commence_time": "2026-12-31T20:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 1300,
-            "away": -7000,
-            "homeSpread": 16.5,
-            "awaySpread": -16.5,
-            "homeSpreadOdds": -114,
-            "awaySpreadOdds": -114
-          },
-          "draftkings": {
-            "home": 1600,
-            "away": -4800,
-            "homeSpread": 16.5,
-            "awaySpread": -16.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -115
-          },
-          "betmgm": {
-            "home": 950,
-            "away": -2500,
-            "homeSpread": 15.5,
-            "awaySpread": -15.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -125
-          }
-        }
-      },
-      "teams": {
-        "Coastal Carolina Chanticleers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Louisiana Tech Bulldogs": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Georgia Southern Eagles",
-        "away": "Louisiana Ragin' Cajuns",
-        "commence_time": "2026-12-31T20:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -172,
-            "away": 136,
-            "homeSpread": -3.5,
-            "awaySpread": 3.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -125
-          },
-          "draftkings": {
-            "home": -175,
-            "away": 135,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -125,
-            "awaySpreadOdds": -105
-          },
-          "betmgm": {
-            "home": -155,
-            "away": 118,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Georgia Southern Eagles": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Louisiana Ragin' Cajuns": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "UT-Arlington Mavericks",
-        "away": "Jacksonville Dolphins",
-        "commence_time": "2026-12-31T20:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 136,
-            "away": -172,
-            "homeSpread": 3.5,
-            "awaySpread": -3.5,
-            "homeSpreadOdds": -128,
-            "awaySpreadOdds": -104
-          },
-          "draftkings": {
-            "home": 124,
-            "away": -160,
-            "homeSpread": 2.5,
-            "awaySpread": -2.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -120
-          },
-          "betmgm": {
-            "home": 155,
-            "away": -200,
-            "homeSpread": 3.5,
-            "awaySpread": -3.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -125
-          }
-        }
-      },
-      "teams": {
-        "UT-Arlington Mavericks": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Jacksonville Dolphins": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Lipscomb Bisons",
-        "away": "West Georgia Wolves",
-        "commence_time": "2026-12-31T20:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -370,
-            "away": 280,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -120
-          },
-          "draftkings": {
-            "home": -298,
-            "away": 220,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -115
-          },
-          "betmgm": {
-            "home": -350,
-            "away": 260,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -115
-          }
-        }
-      },
-      "teams": {
-        "Lipscomb Bisons": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "West Georgia Wolves": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Sam Houston St Bearkats",
-        "away": "Missouri St Bears",
-        "commence_time": "2026-12-31T20:32:27Z",
-        "odds": {
-          "fanduel": {
-            "home": -560,
-            "away": 390,
-            "homeSpread": -8.5,
-            "awaySpread": 8.5,
-            "homeSpreadOdds": -125,
-            "awaySpreadOdds": -106
-          },
-          "draftkings": {
-            "home": -540,
-            "away": 360,
-            "homeSpread": -8.5,
-            "awaySpread": 8.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -115
-          },
-          "betmgm": {
-            "home": -500,
-            "away": 333,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -125,
-            "awaySpreadOdds": -105
-          }
-        }
-      },
-      "teams": {
-        "Sam Houston St Bearkats": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Missouri St Bears": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Abilene Christian Wildcats",
-        "away": "North Florida Ospreys",
-        "commence_time": "2026-12-31T21:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -300,
-            "away": 240,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
+            "home": -800,
+            "away": 570,
+            "homeSpread": -11.5,
+            "awaySpread": 11.5,
             "homeSpreadOdds": -120,
             "awaySpreadOdds": -102
           },
           "draftkings": {
-            "home": -289,
-            "away": 233,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -104,
-            "awaySpreadOdds": -116
+            "home": -730,
+            "away": 536,
+            "homeSpread": -11.5,
+            "awaySpread": 11.5,
+            "homeSpreadOdds": -116,
+            "awaySpreadOdds": -104
           },
           "betmgm": {
-            "home": -325,
-            "away": 240,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -118
-          }
-        }
-      },
-      "teams": {
-        "Abilene Christian Wildcats": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "North Florida Ospreys": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Utah Valley Wolverines",
-        "away": "CSU Bakersfield Roadrunners",
-        "commence_time": "2026-12-31T21:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -250,
-            "away": 205,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
-          },
-          "draftkings": {
-            "home": -256,
-            "away": 208,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -103,
-            "awaySpreadOdds": -118
-          },
-          "betmgm": {
-            "home": -250,
-            "away": 190,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -118
-          }
-        }
-      },
-      "teams": {
-        "Utah Valley Wolverines": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "CSU Bakersfield Roadrunners": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Sacramento St Hornets",
-        "away": "CSU Northridge Matadors",
-        "commence_time": "2026-12-31T21:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 112,
-            "away": -134,
-            "homeSpread": 1.5,
-            "awaySpread": -1.5,
-            "homeSpreadOdds": 100,
-            "awaySpreadOdds": -122
-          },
-          "draftkings": {
-            "home": 111,
-            "away": -134,
-            "homeSpread": 1.5,
-            "awaySpread": -1.5,
-            "homeSpreadOdds": -104,
-            "awaySpreadOdds": -117
-          },
-          "betmgm": {
-            "home": 110,
-            "away": -140,
-            "homeSpread": 2.5,
-            "awaySpread": -2.5,
+            "home": -800,
+            "away": 550,
+            "homeSpread": -11.5,
+            "awaySpread": 11.5,
             "homeSpreadOdds": -118,
-            "awaySpreadOdds": -110
+            "awaySpreadOdds": -102
           }
         }
       },
       "teams": {
-        "Sacramento St Hornets": {
+        "Marist Red Foxes": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1243,7 +61,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "CSU Northridge Matadors": {
+        "Canisius Golden Griffins": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1273,125 +91,30 @@
     },
     {
       "matchup": {
-        "home": "Charleston Cougars",
-        "away": "Northeastern Huskies",
-        "commence_time": "2026-12-31T21:00:00Z",
+        "home": "Winthrop Eagles",
+        "away": "Gardner-Webb Bulldogs",
+        "commence_time": "2027-01-01T19:00:00Z",
         "odds": {
-          "fanduel": {
-            "home": -310,
-            "away": 250,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
-          },
           "draftkings": {
-            "home": -310,
-            "away": 249,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -118
-          },
-          "betmgm": {
-            "home": -300,
-            "away": 240,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          }
-        }
-      },
-      "teams": {
-        "Charleston Cougars": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Northeastern Huskies": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "New Mexico St Aggies",
-        "away": "Florida Int'l Golden Panthers",
-        "commence_time": "2026-12-31T21:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -142,
-            "away": 120,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
+            "home": -223,
+            "away": 182,
+            "homeSpread": -5.5,
+            "awaySpread": 5.5,
             "homeSpreadOdds": -112,
             "awaySpreadOdds": -108
           },
-          "draftkings": {
-            "home": -139,
-            "away": 115,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -109,
-            "awaySpreadOdds": -111
-          },
           "betmgm": {
-            "home": -145,
-            "away": 110,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -115
+            "home": -220,
+            "away": 180,
+            "homeSpread": -5.5,
+            "awaySpread": 5.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           }
         }
       },
       "teams": {
-        "New Mexico St Aggies": {
+        "Winthrop Eagles": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1417,7 +140,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "Florida Int'l Golden Panthers": {
+        "Gardner-Webb Bulldogs": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1447,125 +170,125 @@
     },
     {
       "matchup": {
-        "home": "Marshall Thundering Herd",
-        "away": "South Alabama Jaguars",
-        "commence_time": "2026-12-31T21:00:00Z",
+        "home": "Manhattan Jaspers",
+        "away": "Merrimack Warriors",
+        "commence_time": "2027-01-01T19:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -430,
-            "away": 330,
-            "homeSpread": -8.5,
-            "awaySpread": 8.5,
+            "home": 138,
+            "away": -166,
+            "homeSpread": 3.5,
+            "awaySpread": -3.5,
+            "homeSpreadOdds": -106,
+            "awaySpreadOdds": -114
+          },
+          "draftkings": {
+            "home": 136,
+            "away": -165,
+            "homeSpread": 3.5,
+            "awaySpread": -3.5,
+            "homeSpreadOdds": -107,
+            "awaySpreadOdds": -113
+          },
+          "betmgm": {
+            "home": 140,
+            "away": -170,
+            "homeSpread": 3.5,
+            "awaySpread": -3.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
+          }
+        }
+      },
+      "teams": {
+        "Manhattan Jaspers": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        },
+        "Merrimack Warriors": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        }
+      }
+    },
+    {
+      "matchup": {
+        "home": "Sacred Heart Pioneers",
+        "away": "Niagara Purple Eagles",
+        "commence_time": "2027-01-01T19:00:00Z",
+        "odds": {
+          "fanduel": {
+            "home": -200,
+            "away": 164,
+            "homeSpread": -4.5,
+            "awaySpread": 4.5,
             "homeSpreadOdds": -114,
             "awaySpreadOdds": -106
           },
           "draftkings": {
-            "home": -427,
-            "away": 335,
-            "homeSpread": -9.5,
-            "awaySpread": 9.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -118
+            "home": -197,
+            "away": 162,
+            "homeSpread": -4.5,
+            "awaySpread": 4.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           },
           "betmgm": {
-            "home": -475,
-            "away": 325,
-            "homeSpread": -9.5,
-            "awaySpread": 9.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -125
-          }
-        }
-      },
-      "teams": {
-        "Marshall Thundering Herd": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "South Alabama Jaguars": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Montana St Bobcats",
-        "away": "Portland St Vikings",
-        "commence_time": "2026-12-31T21:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -295,
-            "away": 240,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -120,
+            "home": -200,
+            "away": 165,
+            "homeSpread": -4.5,
+            "awaySpread": 4.5,
+            "homeSpreadOdds": -118,
             "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": -323,
-            "away": 259,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -118
-          },
-          "betmgm": {
-            "home": -325,
-            "away": 240,
-            "homeSpread": -7.5,
-            "awaySpread": 7.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -115
           }
         }
       },
       "teams": {
-        "Montana St Bobcats": {
+        "Sacred Heart Pioneers": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1591,7 +314,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "Portland St Vikings": {
+        "Niagara Purple Eagles": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1621,212 +344,38 @@
     },
     {
       "matchup": {
-        "home": "Weber State Wildcats",
-        "away": "Northern Arizona Lumberjacks",
-        "commence_time": "2026-12-31T21:00:00Z",
+        "home": "Quinnipiac Bobcats",
+        "away": "Saint Peter's Peacocks",
+        "commence_time": "2027-01-01T19:00:00Z",
         "odds": {
           "fanduel": {
-            "home": 158,
-            "away": -188,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
+            "home": -160,
+            "away": 132,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
           },
           "draftkings": {
-            "home": 162,
-            "away": -198,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
+            "home": -168,
+            "away": 138,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -109
           },
           "betmgm": {
-            "home": 160,
-            "away": -210,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -115
-          }
-        }
-      },
-      "teams": {
-        "Weber State Wildcats": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Northern Arizona Lumberjacks": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Eastern Illinois Panthers",
-        "away": "SE Missouri St Redhawks",
-        "commence_time": "2026-12-31T21:30:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 160,
-            "away": -192,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
-          },
-          "draftkings": {
-            "home": 150,
-            "away": -182,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -106
-          },
-          "betmgm": {
-            "home": 154,
-            "away": -190,
-            "homeSpread": 4.5,
-            "awaySpread": -4.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
-          }
-        }
-      },
-      "teams": {
-        "Eastern Illinois Panthers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "SE Missouri St Redhawks": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "CSU Fullerton Titans",
-        "away": "UC San Diego Tritons",
-        "commence_time": "2026-12-31T22:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -255,
-            "away": 210,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
-          },
-          "draftkings": {
-            "home": -281,
-            "away": 227,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
-          },
-          "betmgm": {
-            "home": -275,
-            "away": 225,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
+            "home": -165,
+            "away": 135,
+            "homeSpread": -3.5,
+            "awaySpread": 3.5,
             "homeSpreadOdds": -110,
             "awaySpreadOdds": -110
           }
         }
       },
       "teams": {
-        "CSU Fullerton Titans": {
+        "Quinnipiac Bobcats": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1852,7 +401,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "UC San Diego Tritons": {
+        "Saint Peter's Peacocks": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1882,38 +431,30 @@
     },
     {
       "matchup": {
-        "home": "UC Riverside Highlanders",
-        "away": "Cal Poly Mustangs",
-        "commence_time": "2026-12-31T22:00:00Z",
+        "home": "South Carolina Upstate Spartans",
+        "away": "UNC Asheville Bulldogs",
+        "commence_time": "2027-01-01T19:00:00Z",
         "odds": {
-          "fanduel": {
+          "draftkings": {
+            "home": -116,
+            "away": -104,
+            "homeSpread": -1.5,
+            "awaySpread": 1.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
+          },
+          "betmgm": {
             "home": -118,
             "away": -102,
             "homeSpread": -1.5,
             "awaySpread": 1.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
-          },
-          "draftkings": {
-            "home": -120,
-            "away": 100,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -109,
-            "awaySpreadOdds": -111
-          },
-          "betmgm": {
-            "home": -120,
-            "away": 100,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
             "homeSpreadOdds": -105,
             "awaySpreadOdds": -115
           }
         }
       },
       "teams": {
-        "UC Riverside Highlanders": {
+        "South Carolina Upstate Spartans": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1939,7 +480,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "Cal Poly Mustangs": {
+        "UNC Asheville Bulldogs": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -1969,38 +510,38 @@
     },
     {
       "matchup": {
-        "home": "Creighton Bluejays",
-        "away": "Marquette Golden Eagles",
-        "commence_time": "2026-12-31T22:00:00Z",
+        "home": "Siena Saints",
+        "away": "Iona Gaels",
+        "commence_time": "2027-01-01T20:00:00Z",
         "odds": {
           "fanduel": {
-            "home": -137,
-            "away": 114,
-            "homeSpread": -2.5,
-            "awaySpread": 2.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
+            "home": -375,
+            "away": 290,
+            "homeSpread": -8.5,
+            "awaySpread": 8.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           },
           "draftkings": {
-            "home": -130,
-            "away": 108,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -112,
-            "awaySpreadOdds": -108
+            "home": -375,
+            "away": 297,
+            "homeSpread": -8.5,
+            "awaySpread": 8.5,
+            "homeSpreadOdds": -109,
+            "awaySpreadOdds": -111
           },
           "betmgm": {
-            "home": -130,
-            "away": 105,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
+            "home": -375,
+            "away": 290,
+            "homeSpread": -8.5,
+            "awaySpread": 8.5,
+            "homeSpreadOdds": -110,
+            "awaySpreadOdds": -110
           }
         }
       },
       "teams": {
-        "Creighton Bluejays": {
+        "Siena Saints": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -2026,7 +567,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "Marquette Golden Eagles": {
+        "Iona Gaels": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -2056,473 +597,204 @@
     },
     {
       "matchup": {
-        "home": "West Florida Argonauts",
-        "away": "Eastern Kentucky Colonels",
-        "commence_time": "2026-12-31T22:00:00Z",
+        "home": "Murray St Racers",
+        "away": "Drake Bulldogs",
+        "commence_time": "2027-01-01T21:00:00Z",
+        "odds": {
+          "fanduel": {
+            "home": -2300,
+            "away": 1100,
+            "homeSpread": -16.5,
+            "awaySpread": 16.5,
+            "homeSpreadOdds": -106,
+            "awaySpreadOdds": -114
+          },
+          "draftkings": {
+            "home": -1820,
+            "away": 1120,
+            "homeSpread": -16.5,
+            "awaySpread": 16.5,
+            "homeSpreadOdds": -108,
+            "awaySpreadOdds": -112
+          },
+          "betmgm": {
+            "home": -2000,
+            "away": 950,
+            "homeSpread": -16.5,
+            "awaySpread": 16.5,
+            "homeSpreadOdds": -105,
+            "awaySpreadOdds": -115
+          }
+        }
+      },
+      "teams": {
+        "Murray St Racers": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        },
+        "Drake Bulldogs": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        }
+      }
+    },
+    {
+      "matchup": {
+        "home": "Radford Highlanders",
+        "away": "Presbyterian Blue Hose",
+        "commence_time": "2027-01-01T21:00:00Z",
+        "odds": {
+          "draftkings": {
+            "home": -131,
+            "away": 109,
+            "homeSpread": -1.5,
+            "awaySpread": 1.5,
+            "homeSpreadOdds": -116,
+            "awaySpreadOdds": -104
+          },
+          "betmgm": {
+            "home": -135,
+            "away": 110,
+            "homeSpread": -2.5,
+            "awaySpread": 2.5,
+            "homeSpreadOdds": -102,
+            "awaySpreadOdds": -118
+          }
+        }
+      },
+      "teams": {
+        "Radford Highlanders": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        },
+        "Presbyterian Blue Hose": {
+          "net": null,
+          "previousNet": null,
+          "record": "N/A",
+          "confRecord": "N/A",
+          "quadGames": {
+            "1": {
+              "record": "0-0",
+              "games": []
+            },
+            "2": {
+              "record": "0-0",
+              "games": []
+            },
+            "3": {
+              "record": "0-0",
+              "games": []
+            },
+            "4": {
+              "record": "0-0",
+              "games": []
+            }
+          },
+          "upcoming": [],
+          "kenpom": null
+        }
+      }
+    },
+    {
+      "matchup": {
+        "home": "Belmont Bruins",
+        "away": "UIC Flames",
+        "commence_time": "2027-01-01T22:00:00Z",
         "odds": {
           "fanduel": {
             "home": -108,
-            "away": -113,
+            "away": -111,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
             "homeSpreadOdds": -122,
             "awaySpreadOdds": 100
           },
           "draftkings": {
-            "home": -112,
-            "away": -107,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -101,
-            "awaySpreadOdds": -120
-          },
-          "betmgm": {
-            "home": -118,
-            "away": -110,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -125
-          }
-        }
-      },
-      "teams": {
-        "West Florida Argonauts": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Eastern Kentucky Colonels": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Eastern Washington Eagles",
-        "away": "Southern Utah Thunderbirds",
-        "commence_time": "2026-12-31T22:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -240,
-            "away": 195,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          },
-          "draftkings": {
-            "home": -237,
-            "away": 194,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
-          },
-          "betmgm": {
-            "home": -235,
-            "away": 195,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Eastern Washington Eagles": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Southern Utah Thunderbirds": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Jacksonville St Gamecocks",
-        "away": "Middle Tennessee Blue Raiders",
-        "commence_time": "2026-12-31T22:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -132,
-            "away": 110,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": -123,
-            "away": 102,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
-          },
-          "betmgm": {
-            "home": -125,
-            "away": 105,
-            "homeSpread": -1.5,
-            "awaySpread": 1.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Jacksonville St Gamecocks": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Middle Tennessee Blue Raiders": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Florida Atlantic Owls",
-        "away": "Charlotte 49ers",
-        "commence_time": "2026-12-31T23:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 122,
-            "away": -146,
-            "homeSpread": 2.5,
-            "awaySpread": -2.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
-          },
-          "draftkings": {
-            "home": 124,
-            "away": -149,
-            "homeSpread": 2.5,
-            "awaySpread": -2.5,
-            "homeSpreadOdds": -107,
-            "awaySpreadOdds": -113
-          },
-          "betmgm": {
-            "home": 125,
-            "away": -150,
-            "homeSpread": 2.5,
-            "awaySpread": -2.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          }
-        }
-      },
-      "teams": {
-        "Florida Atlantic Owls": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Charlotte 49ers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Kennesaw St Owls",
-        "away": "Western Kentucky Hilltoppers",
-        "commence_time": "2026-12-31T23:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 110,
-            "away": -132,
+            "home": -107,
+            "away": -113,
             "homeSpread": 1.5,
             "awaySpread": -1.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -120
-          },
-          "draftkings": {
-            "home": 113,
-            "away": -137,
-            "homeSpread": 2.5,
-            "awaySpread": -2.5,
-            "homeSpreadOdds": -112,
-            "awaySpreadOdds": -108
+            "homeSpreadOdds": -114,
+            "awaySpreadOdds": -106
           },
           "betmgm": {
-            "home": 115,
-            "away": -140,
-            "homeSpread": 2.5,
-            "awaySpread": -2.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
-          }
-        }
-      },
-      "teams": {
-        "Kennesaw St Owls": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Western Kentucky Hilltoppers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Long Beach St 49ers",
-        "away": "UC Irvine Anteaters",
-        "commence_time": "2026-12-31T23:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 385,
-            "away": -500,
-            "homeSpread": 10.5,
-            "awaySpread": -10.5,
+            "home": -105,
+            "away": -115,
+            "homeSpread": 1.5,
+            "awaySpread": -1.5,
             "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": 422,
-            "away": -552,
-            "homeSpread": 9.5,
-            "awaySpread": -9.5,
-            "homeSpreadOdds": -106,
-            "awaySpreadOdds": -114
-          },
-          "betmgm": {
-            "home": 400,
-            "away": -550,
-            "homeSpread": 9.5,
-            "awaySpread": -9.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
+            "awaySpreadOdds": 100
           }
         }
       },
       "teams": {
-        "Long Beach St 49ers": {
+        "Belmont Bruins": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -2548,7 +820,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "UC Irvine Anteaters": {
+        "UIC Flames": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -2578,29 +850,21 @@
     },
     {
       "matchup": {
-        "home": "Montana Grizzlies",
-        "away": "N Colorado Bears",
-        "commence_time": "2026-12-31T23:00:00Z",
+        "home": "Longwood Lancers",
+        "away": "Charleston Southern Buccaneers",
+        "commence_time": "2027-01-01T22:00:00Z",
         "odds": {
-          "fanduel": {
-            "home": -215,
-            "away": 176,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          },
           "draftkings": {
-            "home": -227,
-            "away": 186,
+            "home": -220,
+            "away": 180,
             "homeSpread": -5.5,
             "awaySpread": 5.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
+            "homeSpreadOdds": -111,
+            "awaySpreadOdds": -109
           },
           "betmgm": {
-            "home": -225,
-            "away": 185,
+            "home": -220,
+            "away": 180,
             "homeSpread": -5.5,
             "awaySpread": 5.5,
             "homeSpreadOdds": -110,
@@ -2609,7 +873,7 @@
         }
       },
       "teams": {
-        "Montana Grizzlies": {
+        "Longwood Lancers": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -2635,7 +899,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "N Colorado Bears": {
+        "Charleston Southern Buccaneers": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -2665,467 +929,38 @@
     },
     {
       "matchup": {
-        "home": "Butler Bulldogs",
-        "away": "UConn Huskies",
-        "commence_time": "2027-01-01T00:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 310,
-            "away": -385,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          },
-          "draftkings": {
-            "home": 330,
-            "away": -420,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          },
-          "betmgm": {
-            "home": 320,
-            "away": -425,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -105,
-            "awaySpreadOdds": -115
-          }
-        }
-      },
-      "teams": {
-        "Butler Bulldogs": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "UConn Huskies": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Gonzaga Bulldogs",
-        "away": "Cornell Big Red",
-        "commence_time": "2027-01-01T01:00:00Z",
-        "odds": {
-          "fanduel": {
-            "homeSpread": -32.5,
-            "awaySpread": 32.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          },
-          "draftkings": {
-            "homeSpread": -32.5,
-            "awaySpread": 32.5,
-            "homeSpreadOdds": -108,
-            "awaySpreadOdds": -112
-          },
-          "betmgm": {
-            "homeSpread": -32.5,
-            "awaySpread": 32.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Gonzaga Bulldogs": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Cornell Big Red": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Wichita St Shockers",
-        "away": "North Texas Mean Green",
-        "commence_time": "2027-01-01T01:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -520,
-            "away": 390,
-            "homeSpread": -9.5,
-            "awaySpread": 9.5,
-            "homeSpreadOdds": -115,
-            "awaySpreadOdds": -105
-          },
-          "draftkings": {
-            "home": -490,
-            "away": 380,
-            "homeSpread": -9.5,
-            "awaySpread": 9.5,
-            "homeSpreadOdds": -109,
-            "awaySpreadOdds": -111
-          },
-          "betmgm": {
-            "home": -500,
-            "away": 375,
-            "homeSpread": -9.5,
-            "awaySpread": 9.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Wichita St Shockers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "North Texas Mean Green": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Southern Indiana Screaming Eagles",
-        "away": "Tennessee St Tigers",
-        "commence_time": "2027-01-01T01:30:00Z",
-        "odds": {
-          "fanduel": {
-            "home": 310,
-            "away": -385,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          },
-          "draftkings": {
-            "home": 306,
-            "away": -387,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -109,
-            "awaySpreadOdds": -111
-          },
-          "betmgm": {
-            "home": 310,
-            "away": -400,
-            "homeSpread": 8.5,
-            "awaySpread": -8.5,
-            "homeSpreadOdds": -110,
-            "awaySpreadOdds": -110
-          }
-        }
-      },
-      "teams": {
-        "Southern Indiana Screaming Eagles": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "Tennessee St Tigers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Cal Baptist Lancers",
-        "away": "UC Santa Barbara Gauchos",
-        "commence_time": "2027-01-01T02:00:00Z",
+        "home": "Rider Broncs",
+        "away": "Fairfield Stags",
+        "commence_time": "2027-01-02T00:00:00Z",
         "odds": {
           "fanduel": {
             "home": 330,
             "away": -430,
             "homeSpread": 9.5,
             "awaySpread": -9.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": 361,
-            "away": -464,
-            "homeSpread": 9.5,
-            "awaySpread": -9.5,
             "homeSpreadOdds": -114,
             "awaySpreadOdds": -106
           },
-          "betmgm": {
-            "home": 340,
-            "away": -450,
+          "draftkings": {
+            "home": 366,
+            "away": -471,
             "homeSpread": 9.5,
             "awaySpread": -9.5,
-            "homeSpreadOdds": -118,
-            "awaySpreadOdds": -102
-          }
-        }
-      },
-      "teams": {
-        "Cal Baptist Lancers": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        },
-        "UC Santa Barbara Gauchos": {
-          "net": null,
-          "previousNet": null,
-          "record": "N/A",
-          "confRecord": "N/A",
-          "quadGames": {
-            "1": {
-              "record": "0-0",
-              "games": []
-            },
-            "2": {
-              "record": "0-0",
-              "games": []
-            },
-            "3": {
-              "record": "0-0",
-              "games": []
-            },
-            "4": {
-              "record": "0-0",
-              "games": []
-            }
-          },
-          "upcoming": [],
-          "kenpom": null
-        }
-      }
-    },
-    {
-      "matchup": {
-        "home": "Idaho Vandals",
-        "away": "Utah Tech Trailblazers",
-        "commence_time": "2027-01-01T02:00:00Z",
-        "odds": {
-          "fanduel": {
-            "home": -245,
-            "away": 202,
-            "homeSpread": -5.5,
-            "awaySpread": 5.5,
-            "homeSpreadOdds": -120,
-            "awaySpreadOdds": -102
-          },
-          "draftkings": {
-            "home": -257,
-            "away": 209,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -104,
-            "awaySpreadOdds": -117
+            "homeSpreadOdds": -113,
+            "awaySpreadOdds": -107
           },
           "betmgm": {
-            "home": -250,
-            "away": 200,
-            "homeSpread": -6.5,
-            "awaySpread": 6.5,
-            "homeSpreadOdds": -102,
-            "awaySpreadOdds": -118
+            "home": 350,
+            "away": -475,
+            "homeSpread": 9.5,
+            "awaySpread": -9.5,
+            "homeSpreadOdds": -115,
+            "awaySpreadOdds": -105
           }
         }
       },
       "teams": {
-        "Idaho Vandals": {
+        "Rider Broncs": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
@@ -3151,7 +986,7 @@
           "upcoming": [],
           "kenpom": null
         },
-        "Utah Tech Trailblazers": {
+        "Fairfield Stags": {
           "net": null,
           "previousNet": null,
           "record": "N/A",
